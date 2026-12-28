@@ -1,0 +1,23 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: #1e3a8a; 
+  color: #ffffff;          
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;    
+}
+
+a:hover {
+  color: #facc15;            
+}

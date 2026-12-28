@@ -57,3 +57,10 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Composants
+
+- **Header** : barre supérieure qui affiche le titre et le menu de navigation.
+- **EventList** : affiche la liste de tous les événements.
+- **EventCard** : petite « fiche » d'un événement, répétée dans la liste.
+- **EventDetails** : page ouverte par « Voir les détails », avec les informations d'un événement.
+- **NotFound** : page affichée quand l'URL demandée n'existe pas.

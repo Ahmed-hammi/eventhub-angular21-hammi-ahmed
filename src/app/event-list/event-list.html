@@ -1,1 +1,7 @@
-<p>event-list works!</p>
+<p>Favoris : {{ favoritesCount() }}</p>
+
+@for (event of events(); track event.id) {
+  <app-event-card [event]="event" />
+} @empty {
+  <p>Aucun événement disponible</p>
+}
